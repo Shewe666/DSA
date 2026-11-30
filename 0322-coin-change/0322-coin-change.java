@@ -1,40 +1,33 @@
 class Solution {
     public int coinChange(int[] coins, int amount) {
-        //top-down (memoization)
+        //bottom up ->tabulation
         int n = coins.length;
         int[][]dp = new int [n][amount+1];
-        for(int i = 0 ; i<n ; i++){
-            for(int j = 0;j<=amount;j++){
-                dp[i][j]= -1;
-            }
+
+        //base case ;
+        for(int a=0;a<=amount;a++){
+            if(a%coins[0]==0){
+                dp[0][a]=a/coins[0];
+            }else{
+                dp[0][a]=(int)(1e9);   
+            } 
         }
-        int res =recursion(coins,amount,n-1,dp);
-        if(res==(int)(1e9)){
+        for(int i=1;i<n ;i++){
+            for(int a=1;a<=amount;a++){
+                int pick =(int)(1e9);
+                if(a>=coins[i]){
+                pick=1+ dp[i][a-coins[i]];
+                }
+                int noPick= 0+dp[i-1][a];
+
+                dp[i][a]= Math.min(pick,noPick);
+            }
+            
+        }
+        if( dp[n-1][amount] == (int)(1e9)){
             return -1;
         }
-        return res;
-    }
-    public int recursion(int[]coins, int amount,int index,int[][]dp){
-        if(index==0){
-            if(amount%coins[index]==0){
-                dp[0][amount]=amount/coins[index];
-                return dp[0][amount]; 
-            }
-            //if it is not divisible then return max value
-            dp[0][amount]= (int)(1e9);
-            return dp[0][amount];
-        }
-        if(dp[index][amount]!=-1){
-            return dp[index][amount];
-        }
-        //pick no pick
-        int pick =(int)(1e9);
-        if(amount>=coins[index]){
-            pick =1+recursion(coins,amount-coins[index],index,dp);
-        }
-        int noPick =0+ recursion(coins,amount,index-1,dp);
-
-        dp[index][amount] =Math.min(pick,noPick);
-        return dp[index][amount];
+        return dp[n-1][amount];
+        
     }
 }
