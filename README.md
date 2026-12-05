@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Shewe666/DSA/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Shewe666/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Shewe666/DSA/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/Shewe666/DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Shewe666/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shewe666/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Shewe666/DSA/tree/master/0070-climbing-stairs) |
@@ -436,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Shewe666/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Shewe666/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shewe666/DSA/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/Shewe666/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Shewe666/DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shewe666/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Shewe666/DSA/tree/master/0131-palindrome-partitioning) |
@@ -789,4 +791,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1092-shortest-common-supersequence](https://github.com/Shewe666/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Shewe666/DSA/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Shewe666/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
