@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Shewe666/DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Shewe666/DSA/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/Shewe666/DSA/tree/master/0051-n-queens) |
+| [0063-unique-paths-ii](https://github.com/Shewe666/DSA/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/Shewe666/DSA/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Shewe666/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Shewe666/DSA/tree/master/0078-subsets) |
@@ -438,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Shewe666/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shewe666/DSA/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/Shewe666/DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Shewe666/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Shewe666/DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shewe666/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Shewe666/DSA/tree/master/0131-palindrome-partitioning) |
@@ -703,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/Shewe666/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Shewe666/DSA/tree/master/0048-rotate-image) |
+| [0063-unique-paths-ii](https://github.com/Shewe666/DSA/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Shewe666/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Shewe666/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shewe666/DSA/tree/master/0240-search-a-2d-matrix-ii) |
