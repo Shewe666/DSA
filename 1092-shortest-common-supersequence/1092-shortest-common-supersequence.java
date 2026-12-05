@@ -33,6 +33,7 @@ class Solution {
         return res.reverse().toString();
     }
     public int[][] longestCommonSubsequences(String text1, String text2){
+        //Tabultaion
         int n = text1.length();
         int m = text2.length();
         int dp[][] = new int[n+1][m+1];
