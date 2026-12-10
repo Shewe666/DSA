@@ -1,29 +1,38 @@
 class Solution {
     public int change(int amount, int[] coins) {
-        //tabulation:dp+no recursion
+        //memoization:
         int n =  coins.length;
         int[][] dp = new int[n][amount+1];
-        //base case -> when index is zero 
-        for(int a=0;a<=amount;a++){
-            if(a%coins[0]==0){
-                dp[0][a]=1;
+        for(int i =0 ;i<n;i++){
+            Arrays.fill(dp[i],-1);
+        }
+        int res = recur(amount,coins,n-1,dp);
+        return res;
+    }
+    public int recur(int amount, int[]coins, int index,int[][]dp){
+        //base case
+        if(index==0){
+            if(amount%coins[index]==0){
+                dp[index][amount]=1;
+                return dp[index][amount];
             }
             else{
-                dp[0][a]=0;
+                dp[index][amount]=0;
+                return dp[index][amount];
             }
         }
-        //main 
-        
-        for(int i=1;i<n;i++){
-            for(int a =0;a<=amount;a++){
-                int pick=0;
-                if(a>=coins[i]){
-                    pick= dp[i][a-coins[i]];
-                }
-                int noPick = dp[i-1][a];
-                dp[i][a]=pick+noPick;
-            }
+        if(dp[index][amount]!=-1){
+            return dp[index][amount];
         }
-        return dp[n-1][amount];
+
+        //pick no pick
+        int pick = 0;
+        if(amount>=coins[index]){
+            pick= recur(amount-coins[index],coins,index,dp);//in coin change 2 we need not to writw +1 as we are calculating the totl combination not the minnimum number of coins that are required
+        }
+        int noPick=recur(amount,coins,index-1,dp);
+
+        dp[index][amount]=pick+noPick;
+        return dp[index][amount];
     }
 }
