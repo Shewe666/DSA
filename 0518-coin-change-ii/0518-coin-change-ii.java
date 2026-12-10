@@ -11,6 +11,9 @@ class Solution {
     }
     public int recur(int amount, int[]coins, int index,int[][]dp){
         //base case
+        if(amount == 0){
+            return 1;
+        }
         if(index==0){
             if(amount%coins[index]==0){
                 dp[index][amount]=1;
