@@ -14,20 +14,21 @@ class Solution {
         if(i<0 || j<0){
             return 0;
         }
-        if(dp[i][j]!=-1){
-            return dp[i][j];
-        }
+        
         // main
         if(text1.charAt(i)==text2.charAt(j)){
             dp[i][j] = 1+ recursion(i-1,j-1,text1,text2,dp);
             return dp[i][j];
-        }else{
+        }
+        if(dp[i][j]!=-1){
+            return dp[i][j];
+        }
         int iIncrease = 0+ recursion(i-1,j,text1,text2,dp);
         int jIncrease = 0+ recursion(i,j-1,text1,text2,dp);
         dp[i][j] =  Math.max(iIncrease, jIncrease);
         return dp[i][j];
 
-        }
+        
 
     }
 }
