@@ -17,6 +17,7 @@ class Solution {
             if(curr.contains(nums[i])) continue; // skip the particular iteration
             curr.add(nums[i]);
             permutations(nums,curr,res);
+            //backtrack
             curr.remove(curr.size()-1);
         }
     }
