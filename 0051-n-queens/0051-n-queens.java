@@ -13,8 +13,13 @@ class Solution {
         int n = board.length;
         //base case:
         if(col==n){
-            constructRes(board,res);
-            return;
+        List<String> curr = new ArrayList<>();
+        for(int i =0;i<n ;i++){
+            String s = new String(board[i]);
+            curr.add(s);
+        }
+        res.add(curr);
+        return;
         }
         for(int row =0;row<n;row++){
             if(isSafe(board, row, col)){
@@ -43,13 +48,5 @@ class Solution {
         }
         return true;
     }
-    private void constructRes(char board[][], List<List<String>> res){
-        int n = board.length;
-        List<String> curr = new ArrayList<>();
-        for(int i =0;i<n ;i++){
-            String s = new String(board[i]);
-            curr.add(s);
-        }
-        res.add(curr);
-    }
+
 }
