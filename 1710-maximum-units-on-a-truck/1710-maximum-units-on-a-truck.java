@@ -2,16 +2,16 @@ class Solution {
     public int maximumUnits(int[][] boxTypes, int truckSize) {
         Arrays.sort(boxTypes,(a,b)->b[1]-a[1]);
         int n = boxTypes.length;
-        int sum=0;
-        for (int i = 0; i < n; i++) {
-            if (boxTypes[i][0] <= truckSize) {
-                sum += boxTypes[i][0] * boxTypes[i][1];
-                truckSize -= boxTypes[i][0];
-            } else {
-                sum += truckSize * boxTypes[i][1];
-                break;
-            }
+        int maxUnits=0;
+        for (int b[]:boxTypes) {
+           if(truckSize>=b[0]){
+               maxUnits+=b[0]*b[1];
+               truckSize-=b[0]; 
+           }else{
+             maxUnits+=truckSize*b[1];
+             break;
+           }
         }
-        return sum;
+        return maxUnits;
     }
 }
