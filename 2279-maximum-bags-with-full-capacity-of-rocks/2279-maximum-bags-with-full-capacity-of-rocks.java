@@ -10,17 +10,11 @@ class Solution {
        int count =0;
         Arrays.sort(arr,(a,b)->Integer.compare(a[2],b[2]));
         for(int a[]: arr){
-            if(a[2]==0){
-                count++;
-            }
-            else if(a[2]<=aditionalRocks){
+            if(a[2]<=aditionalRocks){
                 aditionalRocks-=a[2];
                 count++;
 
-            }else{
-                break;
-            }
-            
+            }     
         }
         return count;
     }
