@@ -5,14 +5,12 @@ class Solution {
            totalSum+=num;
         }
         int leftSum=0;
-        int rightSum;
         for(int i=0;i<nums.length;i++){
-           
-         rightSum=totalSum-leftSum-nums[i];
+        int rightSum=totalSum-leftSum-nums[i];
          if(leftSum==rightSum){
             return i;
          }
-          leftSum+=nums[i];
+         leftSum+=nums[i];       
         }
         return -1;
     }
