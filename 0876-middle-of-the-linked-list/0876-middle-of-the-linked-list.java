@@ -10,18 +10,12 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        int length =0;
-        ListNode curr = head;
-        while(curr!=null){
-            curr= curr.next ; 
-            length ++;
+        ListNode fast = head;
+        ListNode slow = head;
+        while(fast!=null && fast.next!=null){
+            fast = fast.next.next;
+            slow = slow.next;
         }
-        curr = head;
-        int pos = length/2; //middle element 
-        for( int i =0;i<pos;i++){
-            curr = curr.next;
-        }
-
-        return curr;
+        return slow;
     }
 }
