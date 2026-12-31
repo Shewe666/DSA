@@ -1,6 +1,5 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        // optimized solution o(1)
        int pair1[] = edges[0];
        int pair2[] = edges[1];
         
